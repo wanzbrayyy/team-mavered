@@ -1,0 +1,21 @@
+wanz-framework/
+├── bin/
+│   └── wanz-cli.js
+├── lib/
+│   ├── backend/
+│   │   ├── compiler.js
+│   │   └── runtime.js
+│   └── frontend/
+│       ├── compiler.js
+│       └── runtime.js
+├── template/
+│   ├── src/
+│   │   ├── backend/
+│   │   │   └── server.id
+│   │   └── frontend/
+│   │       └── app.wz
+│   ├── package.json
+│   └── .gitignore
+├── package.json
+├── readme.md
+└── license

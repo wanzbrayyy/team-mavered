@@ -1,0 +1,14 @@
+{
+  "name": "proyek-wanz",
+  "version": "1.0.0",
+  "description": " template simpel",
+  "main": ".wanz-dist/backend/server.js",
+  "scripts": {
+    "start": "node ."
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}

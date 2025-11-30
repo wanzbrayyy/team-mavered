@@ -1,0 +1,34 @@
+{
+  "name": "@wanzofc_tech/team-mavered",
+  "version": "0.1.0",
+  "description": "Framework JavaScript full-stack eksperimental dengan sintaks kustom.",
+  "main": "index.js",
+  "bin": {
+    "wanz": "./bin/wanz-cli.js"
+  },
+  "files": [
+    "bin",
+    "lib",
+    "template",
+    "readme.md",
+    "license"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wanzbrayyy/team-mavered.git"
+  },
+  "keywords": [
+    "framework",
+    "wanz",
+    "full-stack",
+    "cli"
+  ],
+  "author": "wanzofc <wanzofc.tech@gmail.com>",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "chokidar": "^3.5.3",
+    "commander": "^11.1.0",
+    "fs-extra": "^11.2.0"
+  }
+}

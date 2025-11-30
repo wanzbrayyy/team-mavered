@@ -1,0 +1,8 @@
+indonesia tampilkan sapaDunia dari './utils.wz';
+
+fungsi utama() {
+  cetak("Aplikasi Frontend Wanz dimuat!");
+  sapaDunia();
+}
+
+utama();

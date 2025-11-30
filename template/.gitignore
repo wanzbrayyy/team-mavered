@@ -1,0 +1,10 @@
+# Dependencies
+/node_modules
+
+# Build artifacts
+/.wanz-dist
+
+# Log files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*

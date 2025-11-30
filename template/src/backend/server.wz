@@ -1,0 +1,11 @@
+wanz indonesia express = butuh('express');
+wanz aplikasi = express();
+wanz port = 3000;
+
+aplikasi.get('/', (req, res) => {
+  res.send('hai saya dari wanzofc!');
+});
+
+aplikasi.listen(port, () => {
+  cetak(`Server backend berjalan di http://localhost:${port}`);
+});
